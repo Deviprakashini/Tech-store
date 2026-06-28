@@ -1,0 +1,302 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+/* Header */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#1f2937;
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo h2{
+    color:#00d4ff;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00d4ff;
+}
+
+#cartCount{
+    background:red;
+    padding:2px 8px;
+    border-radius:50%;
+    margin-left:5px;
+    font-size:12px;
+}
+
+#themeBtn{
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    padding:70px 20px;
+    background:linear-gradient(135deg,#0ea5e9,#3b82f6);
+    color:white;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+/* Controls */
+
+.controls{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin:40px auto;
+}
+
+.controls input,
+.controls select{
+
+    width:280px;
+    padding:12px;
+
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:16px;
+
+}
+
+/* Products */
+
+#app{
+
+    width:90%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+
+    padding-bottom:60px;
+
+}
+
+.card{
+
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card img{
+
+    width:100%;
+    height:220px;
+    object-fit:cover;
+
+}
+
+.card-body{
+
+    padding:20px;
+
+}
+
+.card h3{
+
+    margin-bottom:10px;
+
+}
+
+.price{
+
+    color:#2563eb;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    margin:10px 0;
+
+}
+
+.card button{
+
+    width:100%;
+    padding:12px;
+
+    border:none;
+    border-radius:8px;
+
+    background:#2563eb;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.card button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* Toast */
+
+#toast{
+
+    position:fixed;
+
+    bottom:30px;
+
+    right:30px;
+
+    background:#16a34a;
+
+    color:white;
+
+    padding:15px 25px;
+
+    border-radius:10px;
+
+    display:none;
+
+}
+
+/* Dark Mode */
+
+.dark{
+
+    background:#111827;
+
+    color:white;
+
+}
+
+.dark header{
+
+    background:#000;
+
+}
+
+.dark .card{
+
+    background:#1f2937;
+
+    color:white;
+
+}
+
+.dark .controls input,
+.dark .controls select{
+
+    background:#1f2937;
+
+    color:white;
+
+    border:1px solid #555;
+
+}
+.cart-summary{
+
+    margin:40px auto;
+    width:350px;
+
+    background:#fff;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+.cart-summary h2{
+
+    margin-bottom:20px;
+
+}
+
+.cart-summary p{
+
+    margin:10px 0;
+
+    font-size:18px;
+
+}
+
+.cart-summary button{
+
+    padding:12px 20px;
+
+    border:none;
+
+    border-radius:8px;
+
+    color:white;
+
+    background:#2563eb;
+
+    cursor:pointer;
+
+    margin-top:20px;
+
+    font-size:16px;
+
+}
